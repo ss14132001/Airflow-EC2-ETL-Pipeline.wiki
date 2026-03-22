@@ -1,5 +1,3 @@
-# EC2 — Airflow Installation Guide
-
 Apache Airflow setup on an Ubuntu EC2 instance, including SQLite (lightweight) and PostgreSQL (production) options.
 
 ---
